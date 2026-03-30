@@ -30,6 +30,8 @@ Run consumer (live graph visualization):
 ```
 python consumer.py
 ```
+<img width="1188" height="843" alt="Snimka zaslona 2026-03-30 195525" src="https://github.com/user-attachments/assets/b8bd4545-fdc6-45f6-a8a5-b9f5510cae53" />
+
 
 ## Partition Balancing Demo
 
@@ -45,6 +47,7 @@ Example:
 - **Instance 1**: Receives 1 partition (DISK metric)
 
 This demonstrates how Kafka distributes partitions across multiple consumers for load balancing. Each instance displays only its assigned metrics - unassigned metrics show blank graphs with 0% usage in the title.
+<img width="1405" height="860" alt="Snimka zaslona 2026-03-30 200822" src="https://github.com/user-attachments/assets/72704e60-1dc2-4ed1-81fb-6672d78715c3" />
 
 ## Files
 
